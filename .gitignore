@@ -1,0 +1,6 @@
+/.bundle/
+/vendor/
+/coverage/
+/artifacts/*.html
+/artifacts/*.json
+
